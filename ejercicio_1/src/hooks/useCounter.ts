@@ -1,19 +1,22 @@
-import React, {useState} from 'react'
+import {useState} from "react";
 
 export const UseCounter = () => {
-
 
     //Creo el estado para el conteo
     const [conteo, setConteo] = useState<number>(0)
 
     //Creo la funcion para incrementar el conteo
     const incrementarConteo = (valor: number) => {
-        setConteo(valor++)
+        setConteo(conteo + valor)
     }
 
 
     const reducirConteo = (valor: number) => {
-        setConteo(valor--)
+        setConteo(conteo - valor)
+    }
+
+    const establecerConteo = (valor: number) => {
+        setConteo(valor)
     }
 
 
@@ -27,6 +30,9 @@ export const UseCounter = () => {
 
         //Actions
         incrementarConteo,
+        reducirConteo,
+        resetearConteo,
+        establecerConteo
 
 
 
