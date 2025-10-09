@@ -15,9 +15,13 @@ function App() {
                         Cada tarjeta usa su propio <code className="fontmono">custom hook</code> para manejar estado y
                         acciones.
                     </p>
-                    <div className="grid gap-6 md:grid-cols-2">
-                        <CounterCard/>
-                        <TodoCard/>
+                    <div className="grid gap-6 md:grid-cols-2 items-start">
+                        <div className={"col-span-1"}>
+                            <CounterCard/>
+                        </div>
+                        <div className={"col-span-1"}>
+                            <TodoCard/>
+                        </div>
                     </div>
                 </div>
             </main>
