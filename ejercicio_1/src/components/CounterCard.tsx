@@ -9,8 +9,7 @@ export const CounterCard = () => {
     return (
 
         <>
-            <div id={"Contenedor_contador"}
-                 className={"flex-col border  border-white rounded-2xl w-full h-full"}>
+            <div id={"Contenedor_contador"} className={"flex-col border  border-white rounded-2xl w-full h-full"}>
 
                 <h1 className={"font-bold text-2xl m-5"}>Contador</h1>
 

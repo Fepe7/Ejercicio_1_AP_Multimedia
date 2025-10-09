@@ -17,7 +17,7 @@ export const TodoCard = () => {
         <>
             <div className={"border border-white rounded-2xl p-5 flex flex-col w-full max-w-3xl"} id={"contenedor_tareas"}>
 
-                <h3 className={"text-2xl pb-2 font-bold"}>Tareas</h3>
+                <h1 className={"text-2xl pb-2 font-bold"}>Tareas</h1>
 
                 {/* Creo un input para añadir las tareas, con el value del estado texto_tarea
                     y un onChange para que cada vez que cambie el input, se actualice el estado */}
